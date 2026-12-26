@@ -2,11 +2,13 @@
 
 > A collaborative, open-source portfolio project bridging **Cybersecurity Engineering** and **Business Systems Analysis**.
 
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Status](https://img.shields.io/badge/Status-Design%20stage-orange)
 ![Stack](https://img.shields.io/badge/Stack-Laravel%20%7C%20React%20%7C%20Inertia.js-blue)
 ![Database](https://img.shields.io/badge/Database-SQLite-lightgrey)
 
 ---
+
+> **Status, December 2026: design stage.** The requirements and the design are finished. The application code and the documents for `/docs` are not in this repository yet, so the setup steps further down will only work once they are.
 
 ## What Is CITAP?
 
@@ -14,11 +16,11 @@ Small businesses and growing IT teams often lack the tools to manage security th
 
 It lets non-technical staff report security issues, gives analysts a structured investigation workspace, and gives managers real-time visibility into the organisation's threat landscape.
 
-This is a **proof-of-concept portfolio project**, and not a commercial product. Its purpose is to demonstrate how cross-functional collaboration between a cybersecurity engineer and a business systems analyst produces a real, working application from structured requirements.
+This is a **proof-of-concept portfolio project**, and not a commercial product. Its purpose is to demonstrate how cross-functional collaboration between a cybersecurity engineer and a business systems analyst turns structured requirements into a working application.
 
 ---
 
-## Key Features
+## Planned Features
 
 | Feature | Description |
 |---|---|
@@ -74,10 +76,12 @@ React (SPA Frontend)  ←→  Inertia.js Bridge  ←→  Laravel (Backend Engine
 This project has been intentionally designed to showcase how business analysis and security engineering work together.
 
 ### 🔐 Security & Engineering - Azwad
-- Designed and implemented the full-stack database schema (SQLite via Laravel Eloquent)
-- Built the VirusTotal API integration and auto-escalation rules engine
-- Translated the MITRE ATT&CK framework into application logic
-- Developed the ticket state-machine lifecycle enforcement
+Responsible for:
+
+- The database schema (SQLite via Laravel Eloquent)
+- The VirusTotal API integration and the auto-escalation rules
+- Turning the MITRE ATT&CK mapping into application logic
+- Enforcing the ticket lifecycle
 
 ### 📋 Business Systems Analysis - Shuaib
 - Authored functional user stories and acceptance criteria (Gherkin format) for all five features
@@ -89,7 +93,7 @@ This project has been intentionally designed to showcase how business analysis a
 
 ---
 
-## Project Structure
+## Planned Project Structure
 
 ```
 CITAP/
@@ -114,7 +118,7 @@ CITAP/
 
 ---
 
-## Getting Started (Local Setup)
+## Local Setup (once the code is published)
 
 > Requires PHP 8.2+, Composer, Node.js 18+
 
@@ -143,11 +147,11 @@ php artisan serve
 npm run dev
 ```
 
-Open `http://localhost:8000` - demo data is pre-loaded. Use the role-switcher in the navbar to view the app as Employee, Analyst, or Manager.
+Then open `http://localhost:8000`. Demo data is pre-loaded. Use the role-switcher in the navbar to view the app as Employee, Analyst, or Manager.
 
 ---
 
-## Predefined Demo Users
+## Planned Demo Users
 
 | Name | Role | Purpose |
 |---|---|---|
@@ -159,7 +163,7 @@ Open `http://localhost:8000` - demo data is pre-loaded. Use the role-switcher in
 
 ## BA Documentation (`/docs`)
 
-The `/docs` folder contains all business analysis artefacts produced during the project:
+The `/docs` folder will hold the business analysis artefacts of the project:
 
 - `user-stories.md` - Formal user stories with Gherkin acceptance criteria
 - `process-flows/` - BPMN diagrams and activity flows for the ticket lifecycle
@@ -179,7 +183,7 @@ The `/docs` folder contains all business analysis artefacts produced during the 
 
 ---
 
-## Why We Built This
+## Why We Are Building This
 
 > "CITAP is not trying to replace enterprise SIEM tools. It's a demonstration that good business analysis, which includes clear requirements, defined workflows, and traceability, turns a security concept into a working, maintainable application."
 
